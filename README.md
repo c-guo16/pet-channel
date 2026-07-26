@@ -8,6 +8,15 @@ server so desktop / mobile pet clients can talk to AI agents in real time.
 - Supports text + image messages, streaming replies, media/file delivery,
   and JPush push notifications.
 
+## OpenClaw compatibility
+
+This plugin was developed and tested against **OpenClaw `2026.3.7`** (the
+version declared by the `clawfile/openclaw` source tree used during plugin
+development). OpenClaw's
+plugin and channel runtime APIs may change between releases; compatibility with
+newer OpenClaw versions is not guaranteed because this plugin is not currently
+updated in lockstep with upstream.
+
 ## Install & build
 
 ```bash
