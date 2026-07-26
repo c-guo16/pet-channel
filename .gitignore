@@ -1,0 +1,11 @@
+node_modules/
+.env
+*.log
+
+# Build artifacts — run `npm install && npm run build` to regenerate.
+# (Generated from src/, must never be committed — they can contain baked-in values.)
+index.cjs.js
+index.cjs.js.map
+index.esm.js
+index.esm.js.map
+index.d.ts

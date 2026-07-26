@@ -1,0 +1,30 @@
+{
+  "id": "pet-channel",
+  "name": "Desktop Pet Channel",
+  "description": "WebSocket channel for desktop pet with image support",
+  "version": "1.1.0",
+  "kind": "channel",
+  "channels": [
+    "pet"
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "port": {
+        "type": "number",
+        "default": 8767,
+        "description": "WebSocket server port"
+      },
+      "host": {
+        "type": "string",
+        "default": "0.0.0.0",
+        "description": "WebSocket server host"
+      },
+      "apiToken": {
+        "type": "string",
+        "description": "API authentication token"
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "@openclaw/pet-channel",
+  "version": "1.1.0",
+  "type": "module",
+  "main": "index.cjs.js",
+  "module": "index.esm.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.cjs.js",
+    "index.cjs.js.map",
+    "index.esm.js",
+    "index.esm.js.map",
+    "index.d.ts",
+    "openclaw.plugin.json",
+    "src"
+  ],
+  "scripts": {
+    "build": "rollup -c rollup.config.mjs",
+    "clean": "node -e \"require('fs').rmSync('index.cjs.js',{force:true});require('fs').rmSync('index.esm.js',{force:true});require('fs').rmSync('index.d.ts',{force:true})\""
+  },
+  "keywords": [
+    "openclaw",
+    "channel",
+    "pet",
+    "desktop-pet"
+  ],
+  "author": "",
+  "license": "MIT",
+  "openclaw": {
+    "extensions": [
+      "./index.esm.js"
+    ],
+    "channel": {
+      "id": "pet",
+      "label": "Desktop Pet",
+      "selectionLabel": "Desktop Pet",
+      "docsPath": "/channels/pet",
+      "docsLabel": "pet-channel",
+      "blurb": "Desktop pet WebSocket channel plugin",
+      "order": 100
+    }
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "sharp": "^0.33.0",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.8",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^15.3.1",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/ws": "^8.5.0",
+    "rollup": "^4.59.0",
+    "rollup-plugin-dts": "^6.3.0",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.3"
+  }
+}
